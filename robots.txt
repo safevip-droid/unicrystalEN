@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# 资源文件允许收录（图片可带来图片搜索流量）
+Allow: /assets/img/
+Allow: /assets/css/
+Allow: /assets/js/
+
+# 404 页面无需抓取
+Disallow: /404.html
+
+# 导出管制承诺书等文档不参与搜索
+Disallow: /assets/Unicrystal_Export_Control_Compliance_Commitment.pptx
+
+# 常见爬虫
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+Sitemap: https://www.unicrystal.cn/sitemap.xml
