@@ -240,7 +240,15 @@
       official_qr_label:'WeChat Official Account',
       official_qr_note:'Scan for updates',
       wechat_label:'WeChat',
-      footer_copy:'© 2026 Suzhou Unicrystal Technology Co., Ltd. / Jiangxi Unicrystal Technology Co., Ltd. All rights reserved.'
+      footer_copy:'© 2026 Suzhou Unicrystal Technology Co., Ltd. / Jiangxi Unicrystal Technology Co., Ltd. All rights reserved.',
+      share_site:'Share Website',
+      share_products:'Share Product Center',
+      share_title:'Share Unicrystal',
+      share_copy:'Copy link',
+      share_copied:'Link copied',
+      share_email:'E-mail',
+      share_native:'More options',
+      share_fail:'Copy failed — please copy the link manually'
     },
 
     zh: {
@@ -482,7 +490,15 @@
       official_qr_label:'微信公众号',
       official_qr_note:'扫码关注获取动态',
       wechat_label:'微信',
-      footer_copy:'© 2026 苏州匀晶光电技术有限公司 / 江西匀晶光电技术有限公司 版权所有。'
+      footer_copy:'© 2026 苏州匀晶光电技术有限公司 / 江西匀晶光电技术有限公司 版权所有。',
+      share_site:'分享官网',
+      share_products:'分享产品中心',
+      share_title:'分享匀晶光电',
+      share_copy:'复制链接',
+      share_copied:'链接已复制',
+      share_email:'邮件分享',
+      share_native:'更多分享方式',
+      share_fail:'复制失败，请手动复制链接'
     },
     'zh-TW': {
       nav_home:'首頁',
@@ -723,7 +739,15 @@
       official_qr_label:'微信公眾號',
       official_qr_note:'掃碼關注獲取動態',
       wechat_label:'微信',
-      footer_copy:'© 2026 蘇州勻晶光電技術有限公司 / 江西勻晶光電技術有限公司 版權所有。'
+      footer_copy:'© 2026 蘇州勻晶光電技術有限公司 / 江西勻晶光電技術有限公司 版權所有。',
+      share_site:'分享官網',
+      share_products:'分享產品中心',
+      share_title:'分享勻晶光電',
+      share_copy:'複製連結',
+      share_copied:'連結已複製',
+      share_email:'郵件分享',
+      share_native:'更多分享方式',
+      share_fail:'複製失敗，請手動複製連結'
     },
     ja: {
       nav_home:'ホーム',
@@ -964,7 +988,15 @@
       official_qr_label:'WeChat公式アカウント',
       official_qr_note:'スキャンして最新情報を確認',
       wechat_label:'WeChat',
-      footer_copy:'© 2026 蘇州匀晶光電技術有限公司 / 江西匀晶光電技術有限公司 無断転載を禁じます。'
+      footer_copy:'© 2026 蘇州匀晶光電技術有限公司 / 江西匀晶光電技術有限公司 無断転載を禁じます。',
+      share_site:'公式サイトを共有',
+      share_products:'製品センターを共有',
+      share_title:'Unicrystal を共有',
+      share_copy:'リンクをコピー',
+      share_copied:'リンクをコピーしました',
+      share_email:'メールで共有',
+      share_native:'その他の共有方法',
+      share_fail:'コピーできませんでした。リンクを手動でコピーしてください'
     },
     ko: {
       nav_home:'홈',
@@ -1205,7 +1237,15 @@
       official_qr_label:'WeChat 공식 계정',
       official_qr_note:'스캔하여 소식 받기',
       wechat_label:'WeChat',
-      footer_copy:'© 2026 쑤저우 Unicrystal Technology Co., Ltd. / 장시 Unicrystal Technology Co., Ltd. All rights reserved.'
+      footer_copy:'© 2026 쑤저우 Unicrystal Technology Co., Ltd. / 장시 Unicrystal Technology Co., Ltd. All rights reserved.',
+      share_site:'공식 사이트 공유',
+      share_products:'제품 센터 공유',
+      share_title:'Unicrystal 공유',
+      share_copy:'링크 복사',
+      share_copied:'링크가 복사되었습니다',
+      share_email:'이메일로 공유',
+      share_native:'더 많은 공유 방법',
+      share_fail:'복사 실패 — 링크를 직접 복사해 주세요'
     }
   };
 
@@ -1407,7 +1447,124 @@ Sent from unicrystal.cn website`
     }
   }
 
-  function init(){ bind(); applyI18n(); }
+  function buildShare(){
+    if(document.querySelector('.share-fab')) return;
+    const fab = document.createElement('div');
+    fab.className = 'share-fab-wrap';
+    fab.innerHTML = `<button type="button" class="share-fab" data-share-trigger="site" aria-haspopup="true" aria-expanded="false" aria-label="Share Website">
+      <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+      <span data-i18n="share_site">Share Website</span>
+    </button>`;
+    document.body.appendChild(fab);
+
+    const pop = document.createElement('div');
+    pop.className = 'share-pop';
+    pop.id = 'sharePop';
+    pop.setAttribute('role', 'dialog');
+    pop.innerHTML = `<div class="share-pop-head">
+        <div class="share-pop-title" data-i18n="share_title">Share Unicrystal</div>
+        <button type="button" class="share-pop-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="share-pop-url" id="shareUrlText"></div>
+      <div class="share-pop-actions">
+        <button type="button" class="share-act" data-share-act="copy"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span><span data-i18n="share_copy">Copy link</span></button>
+        <a class="share-act" data-share-act="x" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>X</a>
+        <a class="share-act" data-share-act="linkedin" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.37 4.28 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></span>LinkedIn</a>
+        <a class="share-act" data-share-act="email" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></span><span data-i18n="share_email">E-mail</span></a>
+      </div>
+      <button type="button" class="share-act share-pop-native" data-share-act="native" data-i18n="share_native">More options</button>
+      <p class="share-pop-status" id="shareStatus"></p>`;
+    document.body.appendChild(pop);
+
+    let activeUrl = '';
+    let activeTitle = '';
+    let activeTrigger = null;
+
+    function position(trigger){
+      if(trigger.classList.contains('share-fab')){
+        pop.style.left = 'auto'; pop.style.top = 'auto';
+        pop.style.right = '22px'; pop.style.bottom = '80px';
+      } else {
+        const r = trigger.getBoundingClientRect();
+        const w = pop.offsetWidth || 276;
+        pop.style.left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12)) + 'px';
+        let top = r.bottom + 8;
+        if(top + pop.offsetHeight > window.innerHeight - 12){
+          top = Math.max(12, r.top - pop.offsetHeight - 8);
+        }
+        pop.style.top = top + 'px';
+        pop.style.right = 'auto'; pop.style.bottom = 'auto';
+      }
+    }
+    function close(){
+      pop.classList.remove('open');
+      if(activeTrigger) activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger = null;
+    }
+    function open(trigger, mode){
+      const u = new URL(mode === 'products' ? 'products.html' : 'index.html', location.href);
+      u.searchParams.set('lang', getLang());
+      activeUrl = u.href;
+      activeTitle = t(mode === 'products' ? 'share_products' : 'share_site') || t('share_title');
+      pop.querySelector('.share-pop-title').textContent = activeTitle;
+      activeTrigger = trigger;
+      trigger.setAttribute('aria-expanded', 'true');
+      document.getElementById('shareUrlText').textContent = activeUrl;
+      document.getElementById('shareStatus').textContent = '';
+      pop.querySelector('[data-share-act="x"]').href = 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(activeUrl) + '&text=' + encodeURIComponent(activeTitle);
+      pop.querySelector('[data-share-act="linkedin"]').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(activeUrl);
+      pop.querySelector('[data-share-act="email"]').href = 'mailto:?subject=' + encodeURIComponent(activeTitle) + '&body=' + encodeURIComponent(activeTitle + '\n' + activeUrl);
+      pop.querySelector('[data-share-act="native"]').style.display = navigator.share ? '' : 'none';
+      pop.classList.add('open');
+      position(trigger);
+    }
+    function copyLink(){
+      const done = ()=>{ document.getElementById('shareStatus').textContent = t('share_copied') || 'Copied'; };
+      const fail = ()=>{ document.getElementById('shareStatus').textContent = t('share_fail') || 'Copy failed'; };
+      function fallback(){
+        const ta = document.createElement('textarea');
+        ta.value = activeUrl;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy') ? done() : fail(); } catch(err){ fail(); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(activeUrl).then(done).catch(fallback);
+      } else fallback();
+    }
+
+    document.addEventListener('click', (e)=>{
+      const trigger = e.target.closest('[data-share-trigger]');
+      if(trigger){
+        e.preventDefault();
+        if(activeTrigger === trigger && pop.classList.contains('open')) close();
+        else open(trigger, trigger.getAttribute('data-share-trigger'));
+        return;
+      }
+      if(e.target.closest('.share-pop-close')){ close(); return; }
+      const act = e.target.closest('[data-share-act]');
+      if(act && pop.contains(act)){
+        e.preventDefault();
+        const kind = act.getAttribute('data-share-act');
+        if(kind === 'copy') copyLink();
+        else if(kind === 'native' && navigator.share){
+          navigator.share({title:activeTitle, text:t('footer_desc'), url:activeUrl}).catch(()=>{});
+        } else if(kind === 'email'){
+          window.location.href = act.href;
+        } else {
+          window.open(act.href, '_blank', 'noopener');
+        }
+        return;
+      }
+      if(!pop.contains(e.target)) close();
+    });
+    window.addEventListener('scroll', ()=>{ if(activeTrigger && !activeTrigger.classList.contains('share-fab')) position(activeTrigger); }, {passive:true});
+    window.addEventListener('resize', ()=>{ if(activeTrigger) position(activeTrigger); });
+    document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') close(); });
+  }
+
+  function init(){ buildShare(); bind(); applyI18n(); }
   if(document.readyState === 'loading'){
     document.addEventListener('DOMContentLoaded', init);
   } else {

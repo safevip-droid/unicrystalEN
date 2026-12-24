@@ -901,3 +901,29 @@ table.spec-table{background:rgba(12,20,32,.78)}
 .footer-brand-social .social-btn--icon .c-icon{width:16px;height:16px;flex:0 0 16px}
 .footer-brand-social .social-btn--icon .c-icon svg{width:16px;height:16px}
 .qr-pop--logo{padding:12px}
+
+/* share buttons */
+.share-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:999px;border:1px solid rgba(95,227,230,.38);background:rgba(11,30,49,.92);color:#d8f6ff;box-shadow:0 10px 30px rgba(0,0,0,.35);backdrop-filter:blur(10px);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.01em;transition:transform .2s,border-color .2s,background .2s}
+.share-fab:hover{transform:translateY(-2px);border-color:#7ee9ee;background:rgba(16,44,70,.96)}
+.share-fab .c-icon{width:18px;height:18px;flex:0 0 18px;color:currentColor;margin:0}
+.share-fab .c-icon svg{width:18px;height:18px}
+.share-inline-row{margin-top:16px}
+.share-inline-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(95,227,230,.32);background:rgba(95,227,230,.08);color:#c9f2f8;font-size:13px;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s}
+.share-inline-btn:hover{background:rgba(95,227,230,.16);border-color:rgba(95,227,230,.6);color:#eefcff}
+.share-inline-btn .c-icon{width:16px;height:16px;flex:0 0 16px;color:currentColor;margin:0}
+.share-inline-btn .c-icon svg{width:16px;height:16px}
+.share-pop{position:fixed;z-index:90;width:276px;max-width:calc(100vw - 24px);padding:14px;border-radius:12px;border:1px solid rgba(120,200,220,.28);background:rgba(10,27,44,.97);box-shadow:0 18px 50px rgba(0,0,0,.45);backdrop-filter:blur(14px);display:none}
+.share-pop.open{display:block}
+.share-pop-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.share-pop-title{margin:0;font-size:13px;font-weight:700;color:#eaf6fc}
+.share-pop-close{border:0;background:none;color:#8ea6b9;font-size:18px;line-height:1;cursor:pointer;padding:2px 4px}
+.share-pop-close:hover{color:#e9fbff}
+.share-pop-url{box-sizing:border-box;width:100%;padding:7px 9px;border-radius:8px;border:1px solid rgba(120,200,220,.18);background:rgba(5,16,28,.7);color:#a9c6d8;font-size:11px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;margin-bottom:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.share-pop-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.share-act{display:inline-flex;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;padding:9px 8px;border-radius:8px;border:1px solid rgba(120,200,220,.2);background:rgba(95,227,230,.06);color:#d4ebf5;font-size:12px;font-weight:600;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s}
+.share-act:hover{background:rgba(95,227,230,.14);border-color:rgba(120,220,230,.45);color:#eefcff}
+.share-act .c-icon{width:15px;height:15px;flex:0 0 15px;color:currentColor;margin:0}
+.share-act .c-icon svg{width:15px;height:15px}
+.share-pop-native{width:100%;margin-top:8px}
+.share-pop-status{margin:8px 0 0;min-height:16px;font-size:11px;color:#8fe9c6;text-align:center}
+@media (max-width:600px){.share-fab{right:14px;bottom:14px;height:42px;padding:0 13px;font-size:12px}}
