@@ -1038,3 +1038,27 @@ table.spec-table{background:rgba(12,20,32,.78)}
   .st-promo{padding:14px}
   .st-note-box{padding:16px 18px}
 }
+
+/* language entry pill (root -> /zh/, /zh/ -> root) */
+.zh-entry{position:absolute;top:100%;right:0;margin-top:8px;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid rgba(95,227,230,.3);border-radius:999px;background:rgba(8,21,35,.92);color:#cbeef4;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap;transition:border-color .15s,background .15s,color .15s;z-index:60}
+.zh-entry:hover{border-color:var(--accent);background:rgba(95,227,230,.12);color:#fff}
+.zh-entry:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.zh-entry-arrow{color:var(--accent);font-size:14px;transition:transform .15s}
+.zh-entry:hover .zh-entry-arrow{transform:translateX(3px)}
+@media (max-width:760px){
+  .zh-entry{position:static;margin:8px 16px 0;justify-content:center}
+}
+
+/* mobile fixes: prevent QR popovers from widening the document, and keep the wordmark from colliding with the menu button */
+@media (max-width:760px){
+  .footer-brand-social .social-pop{left:auto;right:0;transform:translateY(6px)}
+  .footer-brand-social .social-trigger:hover .social-pop,
+  .footer-brand-social .social-trigger:focus-within .social-pop{transform:translateY(0)}
+  .footer-brand-social .social-pop::after{left:auto;right:24px}
+  .brand-wordmark{display:none}
+}
+
+/* very narrow screens: clamp every QR popover inside the viewport */
+@media (max-width:760px){
+  .social-pop,.wechat-qr-pop,.social-pop.qr-pop{width:auto;max-width:calc(100vw - 24px);min-width:0}
+}

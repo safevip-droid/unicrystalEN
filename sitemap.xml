@@ -7,6 +7,19 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/"/>
   </url>
 
   <url>
@@ -14,6 +27,19 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/products.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/products.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/products.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/products.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/products.html"/>
   </url>
 
   <url>
@@ -21,6 +47,19 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/applications.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/applications.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/applications.html"/>
   </url>
 
   <url>
@@ -28,6 +67,79 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/capability.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/capability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/capability.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/capability.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/capability.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/capability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/capability.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/about.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/about.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/about.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/about.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/contact.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/contact.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/contact.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/contact.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/export-control.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/export-control.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/export-control.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/export-control.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.unicrystal.cn/zh/export-control.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/export-control.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/export-control.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/export-control.html"/>
   </url>
 
   <url>
@@ -36,39 +148,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/striation.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/striation-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/striation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/striation.html"/>
   </url>
 
   <url>
-    <loc>https://www.unicrystal.cn/striation-zh.html</loc>
+    <loc>https://www.unicrystal.cn/zh/striation.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/striation-zh.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.unicrystal.cn/striation.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.unicrystal.cn/zh/striation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unicrystal.cn/striation.html"/>
-  </url>
-
-  <url>
-    <loc>https://www.unicrystal.cn/about.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.unicrystal.cn/export-control.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://www.unicrystal.cn/contact.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
 </urlset>

@@ -17,6 +17,8 @@
       hero_cta1:'Explore Products',
       hero_cta2:'Request a Quote',
       hero_badge:'Optical Grade · Customizable',
+      home_st_title:'Striations in Lithium Niobate Wafers',
+      home_st_desc:'Schlieren detection and the four-grade coverage-ratio method of T/YGAZXH 1-2024.',
       stat1_num:'3–8"',
       stat1_label:'Wafer Size Range',
       stat2_num:'CLN / SLN',
@@ -386,6 +388,8 @@
       hero_cta1:'查看产品',
       hero_cta2:'获取报价',
       hero_badge:'光学级 · 可定制',
+      home_st_title:'铌酸锂晶圆脉理条纹',
+      home_st_desc:'纹影法检测与 T/YGAZXH 1-2024 纹路占有比例四级分级方法。',
       stat1_num:'3–8"',
       stat1_label:'晶圆尺寸范围',
       stat2_num:'CLN / SLN',
@@ -754,6 +758,8 @@
       hero_cta1:'查看產品',
       hero_cta2:'獲取報價',
       hero_badge:'光學級 · 可客製',
+      home_st_title:'鈮酸鋰晶圓脈理條紋',
+      home_st_desc:'紋影法檢測與 T/YGAZXH 1-2024 紋路占有比例四級分級方法。',
       stat1_num:'3–8"',
       stat1_label:'晶圓尺寸範圍',
       stat2_num:'CLN / SLN',
@@ -1122,6 +1128,8 @@
       hero_cta1:'製品を見る',
       hero_cta2:'見積り依頼',
       hero_badge:'光学グレード · カスタム対応',
+      home_st_title:'ニオブ酸リチウム結晶の脈理（ストリエーション）',
+      home_st_desc:'シュリーレン法による検出と T/YGAZXH 1-2024 の紋路占有率4段階グレーディング。',
       stat1_num:'3–8"',
       stat1_label:'ウェーハサイズ範囲',
       stat2_num:'CLN / SLN',
@@ -1490,6 +1498,8 @@
       hero_cta1:'제품 보기',
       hero_cta2:'견적 요청',
       hero_badge:'광학급 · 맞춤형',
+      home_st_title:'니오브산리튬 웨이퍼 스트리에이션',
+      home_st_desc:'슐리렌 검출 및 T/YGAZXH 1-2024 문양 점유율 4단계 등급 방법.',
       stat1_num:'3–8"',
       stat1_label:'웨이퍼 크기 범위',
       stat2_num:'CLN / SLN',
@@ -1854,7 +1864,13 @@
     if(x === 'en' || x.startsWith('en')) return 'en';
     return '';
   }
+  // /zh/ directory serves standalone Simplified-Chinese pages (crawler-friendly, no JS needed).
+  // Their content is hardcoded Chinese, so the language must stay 'zh' regardless of stored preference.
+  function inZhDir(){
+    return /(^|\/)zh\//.test(location.pathname);
+  }
   function getLang(){
+    if(inZhDir()) return 'zh';
     const url = new URL(location.href);
     const q = normalizeLang(url.searchParams.get('lang') || '');
     if(q && supported.includes(q)) { localStorage.setItem('uc_lang', q); return q; }
@@ -1872,14 +1888,26 @@
     if(!supported.includes(lang)) lang='en';
     localStorage.setItem('uc_lang', lang);
     const url = new URL(location.href);
+    // Inside /zh/ the pages are already Chinese; other languages live at the site root.
+    if(inZhDir()){
+      if(lang === 'zh') { url.searchParams.delete('lang'); location.href = url.href; return; }
+      const page = url.pathname.split('/').pop() || 'index.html';
+      url.searchParams.set('lang', lang);
+      location.href = '../' + page + url.search + url.hash;
+      return;
+    }
     url.searchParams.set('lang', lang);
     // refresh page to ensure all sections/pages switch cleanly
     location.href = url.pathname.split('/').pop() + url.search + url.hash;
   }
   function applyI18n(){
     const lang=getLang();
+    const zhDir = inZhDir();
     const langMap = {zh:'zh-CN', 'zh-TW':'zh-Hant', ja:'ja', ko:'ko', en:'en'};
-    document.documentElement.lang = langMap[lang] || 'en';
+    // /zh/ pages declare lang="zh-Hans" in markup; keep it as authored.
+    if(!zhDir) document.documentElement.lang = langMap[lang] || 'en';
+    // Static markup on /zh/ pages is hardcoded Chinese with no data-i18n hooks, so this pass
+    // only touches elements built at runtime (share button), where getLang() already yields 'zh'.
     document.querySelectorAll('[data-i18n]').forEach(el=>{
       const k = el.getAttribute('data-i18n');
       const v = t(k);
@@ -1894,16 +1922,19 @@
       if(t(k)) el.setAttribute('placeholder', t(k));
     });
     document.querySelectorAll('.lang-select').forEach(sel=>{ sel.value = lang; });
-    document.querySelectorAll('a[data-keep-lang]').forEach(a=>{
-      const href = a.getAttribute('href');
-      if(!href || href.startsWith('mailto:') || href.startsWith('tel:')) return;
-      if(href.startsWith('#')) return;
-      try {
-        const url = new URL(href, location.href);
-        url.searchParams.set('lang', lang);
-        a.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
-      } catch(e) {}
-    });
+    // /zh/ pages link to sibling Chinese pages directly, so no ?lang= propagation is needed.
+    if(!zhDir){
+      document.querySelectorAll('a[data-keep-lang]').forEach(a=>{
+        const href = a.getAttribute('href');
+        if(!href || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+        if(href.startsWith('#')) return;
+        try {
+          const url = new URL(href, location.href);
+          url.searchParams.set('lang', lang);
+          a.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+        } catch(e) {}
+      });
+    }
     // map switch: zh (Simplified) -> AMap, others (incl. zh-TW) -> Google Maps
     const isZh = (lang === 'zh');
     document.querySelectorAll('[data-map="amap"]').forEach(el=>{ el.style.display = isZh ? '' : 'none'; });
