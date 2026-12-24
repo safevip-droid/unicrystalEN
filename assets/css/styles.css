@@ -850,7 +850,7 @@ table.spec-table{background:rgba(12,20,32,.78)}
 
 /* footer 3-column layout */
 .footer-simple{display:block}
-.footer-simple-grid{display:grid;grid-template-columns:1.25fr 1fr .8fr;gap:34px;align-items:stretch}
+.footer-simple-grid{display:grid;grid-template-columns:1.35fr 1.18fr .58fr;gap:34px;align-items:stretch}
 .footer-simple-col p{margin:0 0 8px;font-size:13px;color:#9fb3c6;line-height:1.75}
 .footer-simple-col a{color:#b8dceb;text-decoration:none}
 .footer-simple-col a:hover{color:#e9fbff;text-decoration:underline;text-underline-offset:3px}
