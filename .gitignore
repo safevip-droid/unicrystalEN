@@ -1,0 +1,4 @@
+# 临时备份目录（本地保留，不提交）
+_orig_backup/
+_unused_assets/
+*.bak
