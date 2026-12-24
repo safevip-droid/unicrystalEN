@@ -163,7 +163,6 @@
       map_rd_note:'Map: No. 265 Jinshajiang Road, Suzhou New District, Jiangsu, China (R&D and Innovation Center).',
       phone_label:'Tel / WeChat',
       email_label:'Email',
-      wechat_label:'WeChat / QQ',
       social_card_wechat:'WeChat',
       social_card_official:'Official',
       social_card_x:'X',
@@ -241,6 +240,11 @@
       official_qr_note:'Scan for updates',
       wechat_label:'WeChat',
       footer_copy:'© 2026 Suzhou Unicrystal Technology Co., Ltd. / Jiangxi Unicrystal Technology Co., Ltd. All rights reserved.',
+      share_wechat:'WeChat',
+      share_wechat_title:'Share via WeChat',
+      share_wechat_note:'Scan with WeChat, then tap ··· to share with friends or Moments',
+      share_wechat_inapp:'Tap the top-right ··· to share with friends or Moments',
+      share_back:'Back',
       share_site:'Share Website',
       share_products:'Share Product Center',
       share_title:'Share Unicrystal',
@@ -413,7 +417,6 @@
       contact_side_note:'用于询价、样品申请与技术支持。',
       phone_label:'电话 / 微信',
       email_label:'邮箱',
-      wechat_label:'微信 / QQ',
       social_card_wechat:'微信',
       social_card_official:'公众号',
       social_card_x:'X',
@@ -491,6 +494,11 @@
       official_qr_note:'扫码关注获取动态',
       wechat_label:'微信',
       footer_copy:'© 2026 苏州匀晶光电技术有限公司 / 江西匀晶光电技术有限公司 版权所有。',
+      share_wechat:'微信',
+      share_wechat_title:'微信分享',
+      share_wechat_note:'用微信扫码后，点击右上角 ··· 分享给好友或朋友圈',
+      share_wechat_inapp:'点击右上角 ··· 分享给好友或朋友圈',
+      share_back:'返回',
       share_site:'分享官网',
       share_products:'分享产品中心',
       share_title:'分享匀晶光电',
@@ -662,7 +670,6 @@
       map_rd_note:'地圖：江蘇省蘇州市高新區金沙江路265號（研發與創新中心）。',
       phone_label:'電話 / 微信',
       email_label:'郵箱',
-      wechat_label:'微信 / QQ',
       social_card_wechat:'微信',
       social_card_official:'公眾號',
       social_card_x:'X',
@@ -740,6 +747,11 @@
       official_qr_note:'掃碼關注獲取動態',
       wechat_label:'微信',
       footer_copy:'© 2026 蘇州勻晶光電技術有限公司 / 江西勻晶光電技術有限公司 版權所有。',
+      share_wechat:'微信',
+      share_wechat_title:'微信分享',
+      share_wechat_note:'用微信掃碼後，點擊右上角 ··· 分享給好友或朋友圈',
+      share_wechat_inapp:'點擊右上角 ··· 分享給好友或朋友圈',
+      share_back:'返回',
       share_site:'分享官網',
       share_products:'分享產品中心',
       share_title:'分享勻晶光電',
@@ -911,7 +923,6 @@
       map_rd_note:'地図：中国江蘇省蘇州市高新区金沙江路265号（研究開発・イノベーションセンター）。',
       phone_label:'電話 / 微信',
       email_label:'メール',
-      wechat_label:'WeChat / QQ',
       social_card_wechat:'WeChat',
       social_card_official:'公式',
       social_card_x:'X',
@@ -989,6 +1000,11 @@
       official_qr_note:'スキャンして最新情報を確認',
       wechat_label:'WeChat',
       footer_copy:'© 2026 蘇州匀晶光電技術有限公司 / 江西匀晶光電技術有限公司 無断転載を禁じます。',
+      share_wechat:'WeChat',
+      share_wechat_title:'WeChat で共有',
+      share_wechat_note:'WeChat で読み取り、右上の ··· から友だちやタイムラインへ共有してください',
+      share_wechat_inapp:'右上の ··· をタップして友だちやタイムラインへ共有してください',
+      share_back:'戻る',
       share_site:'公式サイトを共有',
       share_products:'製品センターを共有',
       share_title:'Unicrystal を共有',
@@ -1160,7 +1176,6 @@
       map_rd_note:'지도: 중국 장쑤성 쑤저우시 고신구 진사장로 265호 (R&D·혁신 센터).',
       phone_label:'전화 / WeChat',
       email_label:'이메일',
-      wechat_label:'WeChat / QQ',
       social_card_wechat:'WeChat',
       social_card_official:'공식',
       social_card_x:'X',
@@ -1238,6 +1253,11 @@
       official_qr_note:'스캔하여 소식 받기',
       wechat_label:'WeChat',
       footer_copy:'© 2026 쑤저우 Unicrystal Technology Co., Ltd. / 장시 Unicrystal Technology Co., Ltd. All rights reserved.',
+      share_wechat:'WeChat',
+      share_wechat_title:'WeChat로 공유',
+      share_wechat_note:'WeChat으로 스캔한 뒤 오른쪽 상단 ··· 에서 친구 또는 모멘트로 공유하세요',
+      share_wechat_inapp:'오른쪽 상단 ··· 을 눌러 친구 또는 모멘트로 공유하세요',
+      share_back:'뒤로',
       share_site:'공식 사이트 공유',
       share_products:'제품 센터 공유',
       share_title:'Unicrystal 공유',
@@ -1465,15 +1485,25 @@ Sent from unicrystal.cn website`
         <div class="share-pop-title" data-i18n="share_title">Share Unicrystal</div>
         <button type="button" class="share-pop-close" aria-label="Close">&times;</button>
       </div>
-      <div class="share-pop-url" id="shareUrlText"></div>
-      <div class="share-pop-actions">
-        <button type="button" class="share-act" data-share-act="copy"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span><span data-i18n="share_copy">Copy link</span></button>
-        <a class="share-act" data-share-act="x" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>X</a>
-        <a class="share-act" data-share-act="linkedin" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.37 4.28 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></span>LinkedIn</a>
-        <a class="share-act" data-share-act="email" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></span><span data-i18n="share_email">E-mail</span></a>
+      <div class="share-pop-main">
+        <div class="share-pop-url" id="shareUrlText"></div>
+        <div class="share-pop-actions">
+          <button type="button" class="share-act" data-share-act="copy"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span><span data-i18n="share_copy">Copy link</span></button>
+          <a class="share-act" data-share-act="x" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>X</a>
+          <a class="share-act" data-share-act="linkedin" target="_blank" rel="noopener" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.37 4.28 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></span>LinkedIn</a>
+          <a class="share-act" data-share-act="email" href="#"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></span><span data-i18n="share_email">E-mail</span></a>
+        </div>
+        <button type="button" class="share-act share-pop-wechat" data-share-act="wechat"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 1.93.98 3.67 2.53 4.89L3 17l2.83-1.42c.83.23 1.72.42 2.67.42.3 0 .59-.02.88-.05A5.7 5.7 0 0 1 9 13.5C9 9.91 12.36 7 16.5 7c.31 0 .61.02.91.05C16.66 4.69 12.95 3 8.5 3Zm-2 4.25a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5Zm4 0a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5ZM16.5 8C12.91 8 10 10.46 10 13.5s2.91 5.5 6.5 5.5c.82 0 1.6-.16 2.32-.36L21 20l-.44-2.2A5.24 5.24 0 0 0 23 13.5C23 10.46 20.09 8 16.5 8Zm-2.25 3.25a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5Zm4.5 0a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5Z"/></svg></span><span data-i18n="share_wechat">WeChat</span></button>
+        <button type="button" class="share-act share-pop-native" data-share-act="native" data-i18n="share_native">More options</button>
+        <p class="share-pop-status" id="shareStatus"></p>
       </div>
-      <button type="button" class="share-act share-pop-native" data-share-act="native" data-i18n="share_native">More options</button>
-      <p class="share-pop-status" id="shareStatus"></p>`;
+      <div class="share-qr-view">
+        <div class="share-pop-title" data-i18n="share_wechat_title">Share via WeChat</div>
+        <img class="share-qr-img" alt="WeChat share QR code">
+        <p class="share-qr-note" data-i18n="share_wechat_note">Scan with WeChat, then tap ··· to share with friends or Moments</p>
+        <p class="share-qr-note share-qr-inapp" data-i18n="share_wechat_inapp">Tap the top-right ··· to share with friends or Moments</p>
+        <button type="button" class="share-act share-qr-back" data-share-act="back" data-i18n="share_back">Back</button>
+      </div>`;
     document.body.appendChild(pop);
 
     let activeUrl = '';
@@ -1496,7 +1526,13 @@ Sent from unicrystal.cn website`
         pop.style.right = 'auto'; pop.style.bottom = 'auto';
       }
     }
+    function showMain(){
+      pop.querySelector('.share-pop-main').style.display = '';
+      pop.querySelector('.share-qr-view').classList.remove('open');
+      pop.querySelector('.share-pop-title').textContent = activeTitle || t('share_title');
+    }
     function close(){
+      if(pop.classList.contains('open')) showMain();
       pop.classList.remove('open');
       if(activeTrigger) activeTrigger.setAttribute('aria-expanded', 'false');
       activeTrigger = null;
@@ -1515,8 +1551,22 @@ Sent from unicrystal.cn website`
       pop.querySelector('[data-share-act="linkedin"]').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(activeUrl);
       pop.querySelector('[data-share-act="email"]').href = 'mailto:?subject=' + encodeURIComponent(activeTitle) + '&body=' + encodeURIComponent(activeTitle + '\n' + activeUrl);
       pop.querySelector('[data-share-act="native"]').style.display = navigator.share ? '' : 'none';
+      showMain();
       pop.classList.add('open');
       position(trigger);
+    }
+    function showWechat(){
+      const inWechat = /MicroMessenger/i.test(navigator.userAgent);
+      const qr = pop.querySelector('.share-qr-img');
+      pop.querySelector('.share-pop-main').style.display = 'none';
+      pop.querySelector('.share-qr-view').classList.add('open');
+      pop.querySelector('.share-pop-title').textContent = t('share_wechat_title');
+      qr.style.display = inWechat ? 'none' : '';
+      qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=8&data=' + encodeURIComponent(activeUrl);
+      pop.querySelectorAll('.share-qr-note').forEach(el=>{
+        el.style.display = el.classList.contains('share-qr-inapp') ? (inWechat ? '' : 'none') : (inWechat ? 'none' : '');
+      });
+      position(activeTrigger);
     }
     function copyLink(){
       const done = ()=>{ document.getElementById('shareStatus').textContent = t('share_copied') || 'Copied'; };
@@ -1548,6 +1598,8 @@ Sent from unicrystal.cn website`
         e.preventDefault();
         const kind = act.getAttribute('data-share-act');
         if(kind === 'copy') copyLink();
+        else if(kind === 'wechat') showWechat();
+        else if(kind === 'back') showMain();
         else if(kind === 'native' && navigator.share){
           navigator.share({title:activeTitle, text:t('footer_desc'), url:activeUrl}).catch(()=>{});
         } else if(kind === 'email'){

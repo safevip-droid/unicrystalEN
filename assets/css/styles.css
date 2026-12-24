@@ -927,3 +927,13 @@ table.spec-table{background:rgba(12,20,32,.78)}
 .share-pop-native{width:100%;margin-top:8px}
 .share-pop-status{margin:8px 0 0;min-height:16px;font-size:11px;color:#8fe9c6;text-align:center}
 @media (max-width:600px){.share-fab{right:14px;bottom:14px;height:42px;padding:0 13px;font-size:12px}}
+
+.share-pop-wechat{width:100%;margin-top:8px}
+.share-pop-wechat .c-icon{color:#8fe9b6}
+.share-qr-view{display:none;text-align:center}
+.share-qr-view.open{display:block}
+.share-qr-view .share-pop-title{margin:2px 0 10px}
+.share-qr-img{width:172px;height:172px;display:block;margin:0 auto 10px;padding:8px;background:#fff;border-radius:10px}
+.share-qr-note{margin:0 0 10px;font-size:11px;line-height:1.6;color:#9fb3c6}
+.share-qr-inapp{display:none}
+.share-qr-back{width:100%}
