@@ -815,35 +815,6 @@ table.spec-table{background:rgba(12,20,32,.78)}
 
 
 /* business registration */
-.reg-disclosure{border:1px solid var(--line);border-radius:12px;background:rgba(13,31,51,.35);padding:0}
-.reg-summary{list-style:none;cursor:pointer;padding:24px 24px 18px;position:relative}
-.reg-summary::-webkit-details-marker{display:none}
-.reg-summary-head{margin-bottom:0}
-.reg-summary-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.reg-summary-hint{font-size:12px;font-weight:600;color:#8fcfd6;border:1px solid rgba(95,227,230,.22);background:rgba(95,227,230,.06);padding:4px 10px;border-radius:999px;letter-spacing:.02em}
-.reg-summary::after{content:"+";position:absolute;right:24px;top:28px;width:28px;height:28px;border-radius:50%;border:1px solid rgba(143,207,214,.28);color:#9fdceb;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}
-.reg-disclosure[open] .reg-summary::after{content:"–"}
-.reg-disclosure[open] .reg-summary{border-bottom:1px solid var(--line);margin-bottom:18px}
-.reg-disclosure .reg-grid{padding:0 24px}
-.reg-disclosure .reg-note{padding:0 24px 22px}
-.reg-link{color:#9fdceb;text-decoration:none;border-bottom:1px solid rgba(159,220,235,.35)}
-.reg-link:hover{color:#c9f6ff;border-bottom-color:rgba(201,246,255,.7)}
-.reg-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
-.reg-card{background:rgba(16,38,61,.55);border:1px solid var(--line);border-radius:10px;padding:24px;backdrop-filter:blur(10px)}
-.reg-card-head{padding-bottom:16px;margin-bottom:14px;border-bottom:1px solid var(--line)}
-.reg-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;color:#9feff1;background:rgba(95,227,230,.08);border:1px solid rgba(95,227,230,.22);margin-bottom:12px}
-.reg-badge--prod{color:#bfe9ff;background:rgba(120,190,255,.08);border-color:rgba(120,190,255,.22)}
-.reg-card h3{margin:0;font-size:20px;line-height:1.35;color:#f3f8fb}
-.reg-cn{margin:6px 0 0;color:#9fb3c6;font-size:14px}
-.reg-list{margin:0;display:grid}
-.reg-row{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:11px 0;border-bottom:1px dashed rgba(120,200,220,.12);align-items:start}
-.reg-row:last-child{border-bottom:none;padding-bottom:0}
-.reg-row dt{margin:0;color:#93a8ba;font-size:13px;line-height:1.7}
-.reg-row dd{margin:0;color:#eaf3f8;font-size:14px;line-height:1.75;word-break:break-word}
-.reg-status{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;color:#9ff0c8;background:rgba(120,230,170,.08);border:1px solid rgba(120,230,170,.22)}
-.reg-note{margin:18px 0 0;font-size:12px;color:#7f99ad;line-height:1.7}
-@media (max-width: 980px){.reg-grid{grid-template-columns:1fr}}
-@media (max-width: 760px){.reg-row{grid-template-columns:1fr;gap:4px;padding:10px 0}.reg-card{padding:20px}.reg-card h3{font-size:18px}.reg-summary{padding:20px 18px 16px}.reg-summary::after{right:18px;top:22px}.reg-disclosure .reg-grid{padding:0 18px}.reg-disclosure .reg-note{padding:0 18px 18px}}
 
 
 /* simple footer (reference-inspired) */
